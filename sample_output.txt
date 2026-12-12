@@ -1,0 +1,30 @@
+
+--- Student Management System ---
+1. Add Student
+2. Display Students
+3. Search Student
+4. Exit
+Enter your choice: Enter Student ID: Enter Student Name: Student Added Successfully!
+
+--- Student Management System ---
+1. Add Student
+2. Display Students
+3. Search Student
+4. Exit
+Enter your choice: ID: 101
+Name: Zaara
+
+--- Student Management System ---
+1. Add Student
+2. Display Students
+3. Search Student
+4. Exit
+Enter your choice: Enter Student ID to search: Student Found!
+Name: Zaara
+
+--- Student Management System ---
+1. Add Student
+2. Display Students
+3. Search Student
+4. Exit
+Enter your choice: Thank You!
